@@ -1,0 +1,49 @@
+{
+  "id": "a-chave-do-recomeco",
+  "title": "A chave do recomeço",
+  "capa": "A chave antiga",
+  "prop": "key",
+  "destaque": "Caminho aberto",
+  "frase": "Uma vida honrada também pode mudar de caminho",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "cinquenta_mais",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Mudar de caminho depois dos cinquenta ainda parece confessar que você perdeu a hora? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa estação rural, uma relojoeira guardava uma chave da oficina onde aprendera o ofício.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O encaixe mudou. Ela insistia na chave antiga; nada cedia, e suas mãos tremiam.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa chave na sua mão. Você protege sua história ou usa o passado para impedir a próxima abertura?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava chamando de lealdade à minha história o medo de abrir um caminho diferente.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A chave antiga não apagava a viagem; mostrava que uma vida honrada também pode mudar de caminho.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Que caminho sua idade ainda mantém fechado?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-13"
+}
