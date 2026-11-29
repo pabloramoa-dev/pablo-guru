@@ -1455,10 +1455,38 @@
         "comments": 0,
         "shares_per_1000_reached": 0.0
       }
+    },
+    {
+      "media_id": "18126800542931666",
+      "window": "24h",
+      "age_hours": 27.37,
+      "collected_at": "2026-11-29T22:09:23.039721+00:00",
+      "metrics": {
+        "reach": 98,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18140122456639820",
+      "window": "72h",
+      "age_hours": 73.96,
+      "collected_at": "2026-11-29T22:09:23.039721+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
     }
   ],
   "status": "ok",
   "errors": [],
-  "updated_at": "2026-11-28T22:08:13.277591+00:00",
+  "updated_at": "2026-11-29T22:09:23.039721+00:00",
   "account": "opabloguru"
 }
