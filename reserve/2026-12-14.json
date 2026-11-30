@@ -1,0 +1,49 @@
+{
+  "id": "a-lampada-do-proposito",
+  "title": "A lâmpada do propósito",
+  "capa": "A luz que não guia",
+  "prop": "lamp",
+  "destaque": "Direção própria",
+  "frase": "Propósito não é manter tudo aceso; é reconhecer a direção",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "empreendedores",
+  "formato": "erro_do_pablo",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando seu pequeno negócio depende de você até para respirar, onde ficou o sentido? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quando eu era aprendiz de faroleiro, carregava uma lâmpada para iluminar a oficina inteira.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Acendi-a diante de tudo. A sala brilhou, mas eu já não sabia onde apontar.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa lâmpada nas suas mãos. Você ilumina o propósito ou tenta provar que tudo depende de você?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava chamando de propósito a obrigação de manter tudo aceso sozinho.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A lâmpada não mostrava meu caminho; revelava que excesso de luz também pode esconder a direção.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O que ainda precisa ficar aceso para você se sentir necessário?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-14"
+}
