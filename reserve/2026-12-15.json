@@ -1,0 +1,49 @@
+{
+  "id": "a-chave-no-bolso",
+  "title": "A chave no bolso",
+  "capa": "A chave estava ali",
+  "prop": "key",
+  "destaque": "Escuta própria",
+  "frase": "Cuidar dos outros não deveria trancar sua própria escuta",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "cuidadores",
+  "formato": "humor",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando cuidar de alguém faz você esquecer até onde deixou as próprias forças? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa casa de interior, uma filha cuidadora guardava uma chave no bolso para abrir a despensa.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A mãe escondia a chave. Depois esquecia. Procuravam juntas; ela estava no bolso da filha.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine a chave na sua mão. Você escuta a família ou só a própria exaustão?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava tão ocupada procurando soluções que não ouvia o que meu próprio corpo pedia.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A chave não abria a despensa; revelava que cuidar de todos pode trancar a escuta de si.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você escutaria se parasse de procurar a chave?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-15"
+}
