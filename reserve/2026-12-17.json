@@ -1,0 +1,49 @@
+{
+  "id": "o-copo-da-inveja",
+  "title": "O copo da inveja",
+  "capa": "A felicidade no copo",
+  "prop": "cup",
+  "destaque": "Olhar preso",
+  "frase": "A comparação ocupa o espaço que o presente poderia preencher",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "recomeco_amoroso",
+  "formato": "caderno",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando o novo amor de alguém parece provar que você perdeu? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa floricultura, uma florista recém-separada guardava um copo azul.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Ouvia o ex feliz, enchia o copo até a borda e derramava tudo.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse copo nas suas mãos: a felicidade dele diminui sua vida ou revela seu olhar preso?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, isso lembra o que eu anotei ontem: “Controlar o caminho pode impedir você de enxergar outra direção.” Eu queria controlar a história dele para não encarar minha falta.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O copo não carregava a felicidade dele; carregava o espaço que a comparação roubava dela.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem ainda está guiando seu olhar?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-17"
+}

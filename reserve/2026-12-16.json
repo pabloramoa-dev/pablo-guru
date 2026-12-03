@@ -1,0 +1,49 @@
+{
+  "id": "a-janela-do-controle",
+  "title": "A janela do controle",
+  "capa": "O vento que você segura",
+  "prop": "window",
+  "destaque": "Visão solta",
+  "frase": "Controlar o caminho pode impedir você de enxergar outra direção",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "vinte_e_poucos",
+  "formato": "marina_discorda",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando você tenta controlar cada escolha para não ficar para trás? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa oficina de pipas, um artesão guardava uma janela de madeira diante do vento.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Ele a segurava com força. O vento mudava. A janela rachou, sem proteger lugar algum.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa janela nas suas mãos: você controla o caminho ou impede que a vida revele outro?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Mas, Pablo Guru, se eu soltar o controle, posso perder ainda mais tempo enquanto todos avançam.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Entendo o medo: a janela não segurava o vento; revelava que o controle também pode quebrar a visão.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O que você tenta proteger, mas já não consegue enxergar?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-16"
+}
