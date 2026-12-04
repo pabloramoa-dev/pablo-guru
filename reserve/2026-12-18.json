@@ -1,0 +1,49 @@
+{
+  "id": "a-janela-da-companhia",
+  "title": "A janela da companhia",
+  "capa": "A casa que espera",
+  "prop": "window",
+  "destaque": "Companhia permitida",
+  "frase": "Desejar companhia não apaga o cuidado que você oferece",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "maes",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando a casa silencia, você se culpa por desejar companhia além de cuidar de todos? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa vila, uma padeira guardava uma janela pequena atrás do balcão.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Toda tarde, olhava a rua enquanto fazia pão. A janela mostrava movimento, mas permanecia fechada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa janela na sua casa: sua solidão pede companhia, ou você a esconde para não parecer egoísta?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu achava que desejar companhia era abandonar quem depende de mim.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A janela não acusava a casa; revelava que cuidar dos outros não precisa apagar quem espera ser encontrada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você deixaria entrar na sua tarde?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-18"
+}
