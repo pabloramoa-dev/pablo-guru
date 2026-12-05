@@ -1,0 +1,49 @@
+{
+  "id": "o-mapa-dos-apagamentos",
+  "title": "O mapa dos apagamentos",
+  "capa": "O nome sob os riscos",
+  "prop": "map",
+  "destaque": "Presença mantida",
+  "frase": "A culpa não precisa apagar sua presença depois do erro",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "introvertidos",
+  "formato": "sem_pergunta",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Em grupos, um erro pequeno faz você desaparecer por dentro? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa feira de artesanato, um cartógrafo tímido guardava um mapa dobrado no bolso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Depois de se calar numa conversa, ele riscava o próprio nome. O mapa ficou cheio de apagamentos.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse mapa na sua mão: você se protege do julgamento ou apaga sua presença antes dele chegar?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu chamava de humildade o medo de continuar visível depois de errar.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O mapa não mostrava um caminho perdido; mostrava a culpa desenhando fronteiras onde ainda havia espaço.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O nome continua existindo, mesmo sob os riscos.",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-19"
+}
