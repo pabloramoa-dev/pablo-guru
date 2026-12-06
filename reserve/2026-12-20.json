@@ -1,0 +1,49 @@
+{
+  "id": "o-espelho-do-comeco",
+  "title": "O espelho do começo",
+  "capa": "O reflexo que sumiu",
+  "prop": "mirror",
+  "destaque": "Começo visível",
+  "frase": "Esperar a perfeição pode apagar o começo que já existe",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "perfeccionistas",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando começar parece impossível sem garantia de fazer tudo perfeito? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa oficina de vidros, uma restauradora guardava um espelho pequeno.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Tentou limpar uma mancha. Esfregou tanto que apagou o reflexo e deixou o vidro opaco.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse espelho diante de você. O que sua espera por perfeição está apagando antes de começar?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava protegendo meu começo, mas também apagando a chance de existir nele.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O espelho não ficou puro; ficou sem reflexo: a exigência de perfeição pode esconder até o primeiro gesto.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O que você apaga antes de se mostrar?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-20"
+}
