@@ -1,0 +1,49 @@
+{
+  "id": "a-janela-do-pedido",
+  "title": "A janela do pedido",
+  "capa": "A janela que emperrou",
+  "prop": "window",
+  "destaque": "Confiança partilhada",
+  "frase": "Pedir ajuda também ensina confiança",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "pais_de_adolescentes",
+  "formato": "erro_do_pablo",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando seu adolescente pede ajuda, você teme que admitir a sua também diminua sua autoridade? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quando eu era aprendiz de marceneiro, tentei ajustar sozinho a janela do quarto do meu irmão.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Ela emperrou. Forcei a madeira, manchei o vidro e deixei o quarto sem luz.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa janela na sua casa. Pedir ajuda ao filho ameaçaria sua autoridade ou revelaria confiança?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava escondendo meu limite para continuar parecendo a única pessoa capaz de proteger meu filho.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A janela não precisava de um pai perfeito; precisava de uma mão que aceitasse outra mão.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Seu filho conhece seu pedido de ajuda?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-21"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "o-livro-que-nao-sabia",
+  "title": "O livro que não sabia",
+  "capa": "A página em branco",
+  "prop": "book",
+  "destaque": "Humildade viva",
+  "frase": "A experiência também precisa de espaço para não saber",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "quem_cuida_na_saude",
+  "formato": "humor",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Depois de cuidar de todo mundo, admitir um erro ainda parece derrubar sua autoridade? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa enfermaria, uma enfermeira-chefe carregava um livro enorme, certa de que sabia tudo.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O livro escorregou, caiu no carrinho e abriu numa página em branco. Ela tentou fechá-lo; ele insistiu.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse livro nas suas mãos. O que seu orgulho protege: sua experiência ou o medo de parecer humana?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava usando minha experiência como armadura, até para esconder uma dúvida simples.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O livro não desmentia seu saber; apenas mostrava que orgulho também pode virar uma capa pesada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem poderia respirar melhor se você dissesse “não sei”?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-22"
+}
