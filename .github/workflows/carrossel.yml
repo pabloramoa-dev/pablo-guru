@@ -10,6 +10,10 @@ name: Pablo Guru Carrossel 18h
 on:
   schedule:
     - cron: "7 20 * * *"   # 17h07 em Brasília
+  # Disparo pontual pelo cron-job.org às 17h07 (o schedule do GitHub tem
+  # chegado com 4h+ de atraso e o carrossel era recusado por horário).
+  repository_dispatch:
+    types: [carrossel_18h]
   workflow_dispatch:
     inputs:
       dia:
