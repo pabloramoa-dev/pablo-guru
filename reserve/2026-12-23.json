@@ -1,0 +1,49 @@
+{
+  "id": "o-mapa-da-hora-certa",
+  "title": "O mapa da hora certa",
+  "capa": "O caminho antes da hora",
+  "prop": "map",
+  "destaque": "Hora própria",
+  "frase": "Nem todo caminho precisa ser antecipado",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "professores",
+  "formato": "marina_discorda",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando seus alunos avançam, mas você sente que ficou sem tempo para si? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa escola rural, um professor de geografia guardava um mapa dobrado na gaveta.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Ele o abria antes da aula e tentava marcar todos os caminhos. O papel rasgou no meio.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse mapa no seu colo: você está dando tempo aos alunos ou tentando chegar antes deles?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Mas, Pablo Guru, se eu não antecipar tudo, posso deixar alguém para trás.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Entendo seu receio. O mapa rasgado não mostrava alunos perdidos; mostrava um professor tentando viver o futuro antes da hora.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Que momento sua pressa está impedindo de acontecer?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-23"
+}
