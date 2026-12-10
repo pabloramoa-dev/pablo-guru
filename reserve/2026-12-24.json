@@ -1,0 +1,49 @@
+{
+  "id": "o-copo-do-descanso",
+  "title": "O copo que secou",
+  "capa": "O descanso que esvazia",
+  "prop": "cup",
+  "destaque": "Espaço interior",
+  "frase": "Parar não abandona a busca; abre espaço para escutá-la",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "busca_espiritual",
+  "formato": "caderno",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando até descansar parece afastar você do sentido da vida? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa casa de retiro, um oleiro guardava um copo de barro ao lado do forno.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Toda noite, enchia-o e mantinha o fogo aceso. Pela manhã, a água evaporava; a borda rachou.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse copo nas suas mãos. Seu descanso precisa produzir sentido, ou você teme encontrar o vazio?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, isso lembra o que anotei ontem: “Nem todo caminho precisa ser antecipado”. Eu também posso parar sem abandonar minha busca.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O copo não precisava permanecer cheio para ter valor; vazio, revelava espaço para escutar o que o fogo escondia.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O que seu silêncio pode revelar?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-24"
+}
