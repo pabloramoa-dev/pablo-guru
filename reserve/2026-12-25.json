@@ -1,0 +1,49 @@
+{
+  "id": "a-ponte-da-raiva",
+  "title": "A ponte da raiva",
+  "capa": "A ponte para provar",
+  "prop": "bridge",
+  "destaque": "Aprovação ausente",
+  "frase": "A raiva também pode construir um monumento à aprovação que faltou",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "filhos_adultos",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando seus pais discordam, a raiva faz você querer provar que já cresceu? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa vila, um pedreiro construía uma ponte entre sua casa e a dos pais.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Cada crítica deles virava pedra. Ele engrossava a ponte até cobrir o rio.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa ponte diante de você. Você quer atravessar até eles ou vencer a distância para provar que cresceu?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava usando a raiva para obrigá-los a reconhecer uma adulta que eu ainda tentava provar ser.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A ponte ficou larga, mas não aproximou ninguém: a raiva também pode construir um monumento à aprovação que faltou.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você ainda tenta convencer de que cresceu?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-25"
+}
