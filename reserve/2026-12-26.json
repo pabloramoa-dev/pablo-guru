@@ -1,0 +1,49 @@
+{
+  "id": "o-livro-entre-nos",
+  "title": "O livro entre nós",
+  "capa": "A página que ficou fechada",
+  "prop": "book",
+  "destaque": "Confiança aberta",
+  "frase": "A confiança começa quando o casal deixa de esconder a página difícil",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "casais",
+  "formato": "sem_pergunta",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Na rotina do casal, confiar ainda parece arriscar mais uma decepção? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa pousada, uma estalajadeira guardava um livro de reservas entre ela e o marido.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quando algo a magoava, ela fechava o livro. Ele via a capa e imaginava páginas piores.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse livro entre vocês. O silêncio protege o vínculo ou deixa o outro escrever sozinho a história?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava chamando de proteção o medo de mostrar o que realmente me feriu.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O livro fechado não guardava paz; guardava espaço para a desconfiança inventar o final.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Entre vocês, ainda existe uma página que ninguém ousa abrir.",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-26"
+}
