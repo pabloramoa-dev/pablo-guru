@@ -1,0 +1,49 @@
+{
+  "id": "a-janela-sem-manchas",
+  "title": "A janela sem manchas",
+  "capa": "A vista que desapareceu",
+  "prop": "window",
+  "destaque": "Olhar possível",
+  "frase": "A perfeição pode apagar a paisagem que já acolhe você",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "longe_de_casa",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Na cidade nova, você adia encontros até se sentir perfeitamente à vontade? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa pensão estrangeira, uma vidraceira recém-chegada guardava uma janela diante da cama.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Polia cada mancha para enxergar a rua. O vidro ficou tão brilhante que refletia apenas o quarto.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa janela nas suas mãos. Você espera se sentir pronta ou já perdeu a paisagem que poderia acolhê-la?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava chamando de adaptação o medo de ser vista ainda deslocada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A janela não precisava desaparecer para mostrar a rua; bastava deixar que a paisagem atravessasse suas marcas.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem poderia encontrar você como está?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-27"
+}
