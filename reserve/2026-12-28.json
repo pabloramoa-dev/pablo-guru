@@ -1,0 +1,49 @@
+{
+  "id": "o-livro-da-volta",
+  "title": "O livro da volta",
+  "capa": "A saudade na prova",
+  "prop": "book",
+  "destaque": "Futuro possível",
+  "frase": "A saudade pode acompanhar o caminho sem decidir seu destino",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "concurseiros",
+  "formato": "erro_do_pablo",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "A saudade da vida antes da prova faz seu futuro parecer uma perda? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quando eu era aprendiz de encadernador, guardava um livro da minha cidade enquanto estudava numa escola distante.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Eu relia as mesmas páginas. O livro ficou aberto, mas meu olhar parou no passado.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse livro no seu colo. Você sente falta de casa ou transforma a saudade numa prova contra o caminho?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu chamava de saudade o medo de seguir sem voltar a ser quem fui.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O livro não guardava minha cidade; guardava o passado que eu usava para duvidar do futuro.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você ainda precisa deixar ir sem deixar de amar?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-28"
+}
