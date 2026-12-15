@@ -121,9 +121,8 @@ def gerar(dia: str) -> dict:
 
 
 def legenda(c: dict) -> str:
-    tags = HASHTAGS_BASE + [t if t.startswith('#') else '#' + t for t in c.get('hashtags', [])]
-    partes = [c['titulo'], c['legenda'],
+    partes = ['Reflexão e autoconhecimento: ' + c['titulo'], c['legenda'],
               '“' + c['fechamento'] + '” — Pablo Guru',
               'Salve para reler e mande para alguém que está nessa busca.',
               'Siga @opabloguru: uma história por dia e um carrossel às 18h.']
-    return '\n\n'.join(partes) + '\n\n' + ' '.join(tags[:10])
+    return '\n\n'.join(partes)
