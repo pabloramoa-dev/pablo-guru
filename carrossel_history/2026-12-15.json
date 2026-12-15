@@ -1,0 +1,40 @@
+{
+  "data": "2026-12-15",
+  "titulo": "Presença não é apertar pause",
+  "conteudo": {
+    "id": "presenca-sem-pausa",
+    "titulo": "Presença não é apertar pause",
+    "subtitulo": "Estar aqui exige mais do que abandonar o celular",
+    "slides": [
+      {
+        "titulo": "O que é presença",
+        "texto": "Presença é perceber o que acontece agora, sem transformar cada sensação em problema, lição ou conteúdo."
+      },
+      {
+        "titulo": "Como ela escapa",
+        "texto": "Você conversa pensando na resposta, descansa planejando amanhã e atravessa o dia narrando tudo para alguém."
+      },
+      {
+        "titulo": "O que se perde",
+        "texto": "Quando a mente vive adiante, o momento vira sala de espera. A vida acontece, mas quase nunca encontra você inteiro."
+      },
+      {
+        "titulo": "Um caminho possível",
+        "texto": "Pare por alguns segundos. Note três coisas ao redor, uma sensação no corpo e o próximo gesto, sem exigir calma perfeita."
+      },
+      {
+        "titulo": "Uma pergunta honesta",
+        "texto": "Em que parte do seu dia você está fisicamente presente, mas emocionalmente ausente?"
+      }
+    ],
+    "fechamento": "A presença é uma janela aberta: não controla o vento, apenas deixa você sentir que ele chegou.",
+    "legenda": "Estar no presente não é expulsar pensamentos. É parar de abandonar o momento toda vez que eles chegam.",
+    "hashtags": [
+      "#presenca",
+      "#atencao",
+      "#espiritualidadesemcliche"
+    ]
+  },
+  "estado": "preparado",
+  "atualizado": "2026-12-15T11:57:42-03:00"
+}
