@@ -54,16 +54,13 @@ def pagina(ep):
 def legenda(ep):
     """Texto do post: gancho, a parábola em uma linha, a frase para salvar
     (página do caderno da Marina), a pergunta final e o convite para seguir.
-    Hashtags: 5 do nicho + 3 do público do episódio."""
-    from daily.publicos import hashtags
+    SEO: reflexão e autoconhecimento, sem hashtags."""
     seg=[s['text'] for s in ep['segments']]
-    partes=[ep.get('hook_text',seg[0]),seg[1]]
+    partes=['Reflexão e autoconhecimento: '+ep.get('hook_text',seg[0]),seg[1]]
     if ep.get('frase'):partes.append(f"📓 Página {pagina(ep)} do caderno da Marina: “{ep['frase']}”")
     partes.append(seg[-1])
     partes.append('Siga @opabloguru para receber uma história assim todo dia.')
-    tags=list(HASHTAGS_BASE)+hashtags(ep.get('publico'))
-    if len(tags)<8:tags+=['#parabola','#vidainterior','#desenvolvimentopessoal'][:8-len(tags)]
-    return '\n\n'.join(partes)+'\n\n'+' '.join(tags)
+    return '\n\n'.join(partes)
 
 def main():
     ap=argparse.ArgumentParser()
