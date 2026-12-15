@@ -1973,10 +1973,66 @@
         "comments": 0,
         "shares_per_1000_reached": null
       }
+    },
+    {
+      "media_id": "18438818857148573",
+      "window": "24h",
+      "age_hours": 33.44,
+      "collected_at": "2026-12-15T11:59:59.357024+00:00",
+      "metrics": {
+        "reach": 112,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18114008006271114",
+      "window": "24h",
+      "age_hours": 39.0,
+      "collected_at": "2026-12-15T11:59:59.357024+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18065698691534091",
+      "window": "72h",
+      "age_hours": 80.03,
+      "collected_at": "2026-12-15T11:59:59.357024+00:00",
+      "metrics": {
+        "reach": 38,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18112063277249222",
+      "window": "72h",
+      "age_hours": 87.0,
+      "collected_at": "2026-12-15T11:59:59.357024+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
     }
   ],
   "status": "ok",
   "errors": [],
-  "updated_at": "2026-12-14T05:40:15.218478+00:00",
+  "updated_at": "2026-12-15T11:59:59.357024+00:00",
   "account": "opabloguru"
 }
