@@ -1,0 +1,49 @@
+{
+  "id": "o-livro-da-banca",
+  "title": "O livro da banca",
+  "capa": "A banca sem dono",
+  "prop": "book",
+  "destaque": "Presença solta",
+  "frase": "Soltar o controle não apaga o que você construiu",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "empreendedores",
+  "formato": "marina_discorda",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Seu negócio depende de cada decisão, e soltar qualquer controle parece deixá-lo cair? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa feira de bairro, um livreiro mantinha um livro aberto sobre a banca, anotando tudo que vendia.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quando a tarde acabava, ele fechava o livro, mas levava a banca inteira na memória.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse livro nas suas mãos. Você está cuidando do negócio ou tentando impedir que ele exista sem você?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Mas, Pablo Guru, eu temo que soltar o controle revele que nada funciona sem mim.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Entendo seu receio. Mas o livro não guardava o negócio; revelava que seu apego confundia presença com indispensabilidade.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O que você ainda precisa carregar sozinho?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-30"
+}
