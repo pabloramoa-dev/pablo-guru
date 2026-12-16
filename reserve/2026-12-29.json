@@ -1,0 +1,49 @@
+{
+  "id": "a-bolsa-do-tamanho",
+  "title": "A bolsa do tamanho",
+  "capa": "A bolsa desistiu primeiro",
+  "prop": "bag",
+  "destaque": "Tamanho próprio",
+  "frase": "O passado não mede o tamanho da sua próxima tentativa",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "cinquenta_mais",
+  "formato": "humor",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Aos cinquenta, ainda duvida de si quando pensa em começar algo diferente? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa feira de bairro, uma costureira guardava uma bolsa enorme no colo.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Cada tentativa frustrada virava peso. Um dia, a bolsa caiu e sentou no chão antes dela.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa bolsa aos seus pés. Você carrega lembranças ou deixou que elas decidissem seu tamanho?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu chamava de prudência o medo de tentar de novo. A bolsa estava cheia de histórias repetidas.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A bolsa não era prova de fracasso; era o peso de acreditar que o passado ainda media seu tamanho.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Que sonho ainda espera você diminuir o peso?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-29"
+}
