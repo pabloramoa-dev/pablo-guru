@@ -1,0 +1,49 @@
+{
+  "id": "o-copo-da-medida",
+  "title": "O copo da medida",
+  "capa": "A medida do seu cuidado",
+  "prop": "cup",
+  "destaque": "Medida inventada",
+  "frase": "Comparar cuidados transforma amor em uma medida impossível",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "cuidadores",
+  "formato": "caderno",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Ao cuidar de alguém, você compara seu cansaço ao de quem parece ajudar mais? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa casa antiga, uma cuidadora de pai guardava um copo de porcelana.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Ela enchia o copo até a borda para provar que ainda dava conta. A água transbordava.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse copo nas suas mãos. Você mede seu amor pelo quanto aguenta, ou pelo quanto os outros aparentam carregar?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, isso lembra o que anotei ontem: “Soltar o controle não apaga o que você construiu.” Eu também me comparo para não soltar nada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O copo cheio não mostrava amor maior; mostrava uma medida inventada pela comparação.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você tenta superar enquanto cuida?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2026-12-31"
+}
