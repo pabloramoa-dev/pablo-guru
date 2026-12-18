@@ -1,0 +1,49 @@
+{
+  "id": "a-corrente-do-atraso",
+  "title": "A corrente do atraso",
+  "capa": "O peso do caminho atrasado",
+  "prop": "chain",
+  "destaque": "Futuro solto",
+  "frase": "O perdão solta o futuro da sentença que o passado inventou",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "vinte_e_poucos",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Quando todos parecem avançar, você ainda se pune pelo caminho que atrasou? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa oficina de encadernação, um encadernador guardava uma corrente enferrujada presa ao próprio avental.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Cada erro do passado ganhava um elo. A corrente cresceu, arrastando-se pelo chão e prendendo seus passos.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa corrente na sua cintura. Você carrega a lembrança do erro ou a sentença que inventou sobre si?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava chamando de responsabilidade o hábito de me punir por não estar onde meus amigos estão.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A corrente não protegia sua história; transformava arrependimento em prisão para um caminho que ainda podia nascer.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Qual erro ainda está decidindo seu próximo passo?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-01"
+}
