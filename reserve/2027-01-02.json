@@ -1,0 +1,49 @@
+{
+  "id": "a-chave-do-novo-comeco",
+  "title": "A chave do novo começo",
+  "capa": "A fechadura ainda espera",
+  "prop": "key",
+  "destaque": "Porta possível",
+  "frase": "Um começo novo não apaga o amor que terminou",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "recomeco_amoroso",
+  "formato": "sem_pergunta",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Depois do término, você adia um novo começo para não se ferir de novo? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa oficina de fechaduras, uma aprendiz guardava uma chave do antigo apartamento.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Toda vez que encontrava alguém, segurava a chave. A fechadura nova esperava, intacta.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa chave na sua mão. Você se protege ou mantém o passado girando na mesma fechadura?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava chamando de cautela o medo de abrir espaço para alguém diferente.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A chave antiga não protegia seu coração; mantinha o passado girando na mesma fechadura.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Um começo pode nascer sem apagar a porta que ficou.",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-02"
+}
