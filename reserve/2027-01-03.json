@@ -1,0 +1,49 @@
+{
+  "id": "a-lupa-do-silencio",
+  "title": "A lupa do silêncio",
+  "capa": "O silêncio sem culpa",
+  "prop": "magnifier",
+  "destaque": "Presença própria",
+  "frase": "O silêncio revela quem você é além do cuidado",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "maes",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Entre cuidar de todos, quando o silêncio para você parece culpa? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa cozinha de vila, uma padeira guardava uma lupa junto ao forno.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Ela examinava cada migalha, procurando falhas. Enquanto isso, o pão crescia quieto, sem pedir sua atenção.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa lupa na sua mão. O que seu olhar ocupado não escuta quando tudo ao redor finalmente silencia?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu confundia silêncio com abandono; até meu descanso precisava provar que eu continuava cuidando.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A lupa não revelava defeitos no pão; revelava o medo de uma mãe desaparecer quando não está consertando nada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você seria no instante em que ninguém precisasse de você?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-03"
+}
