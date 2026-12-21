@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Remove artefatos Pablo Guru já publicados, e diários antigos após 72h.
+"""Remove somente artefatos Pablo Guru de publicações confirmadas após 72 horas.
 
 Somente GitHub Actions, usando GITHUB_TOKEN com actions:write.
 Não toca arquivos de vídeos de teste ainda em avaliação e não apaga históricos.
@@ -65,8 +65,8 @@ while True:
         created = dt.datetime.fromisoformat(item["created_at"].replace("Z", "+00:00"))
         idade_h = (agora - created).total_seconds() / 3600.0
         publicado = run_id in publicados
-        # Publicado: apagar já; não publicado: aguardar 72h para permitir recuperação.
-        if not publicado and idade_h < 72:
+        # Sem recibo confirmado, preservar mesmo quando antigo; nunca apagar antes de 72h.
+        if not publicado or idade_h < 72:
             preservados.append(nome)
             continue
         try:
