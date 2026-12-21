@@ -33,7 +33,7 @@ def chamada(caminho, dados=None, consulta=None):
 
 
 def criar_container(video_url, legenda, capa_url=''):
-    dados = {'media_type': 'REELS', 'video_url': video_url, 'caption': legenda}
+    dados = {'media_type': 'REELS', 'video_url': video_url, 'caption': legenda, 'is_ai_generated': 'true'}
     if capa_url:
         dados['cover_url'] = capa_url
     return chamada('/me/media', dados=dados)['id']

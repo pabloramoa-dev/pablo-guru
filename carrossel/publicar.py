@@ -108,7 +108,7 @@ def publicar(args):
         filho = chamada('/me/media', dados={'image_url': url, 'is_carousel_item': 'true'})['id']
         esperar(filho)
         filhos.append(filho)
-    pai = chamada('/me/media', dados={'media_type': 'CAROUSEL', 'children': ','.join(filhos),
+    pai = chamada('/me/media', dados={'media_type': 'CAROUSEL', 'is_ai_generated': 'true', 'children': ','.join(filhos),
                                       'caption': legenda})['id']
     esperar(pai)
     esperar_horario(args.dia)
