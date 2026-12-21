@@ -1,0 +1,49 @@
+{
+  "id": "o-copo-do-limite",
+  "title": "O copo do limite",
+  "capa": "O sim que rachou",
+  "prop": "cup",
+  "destaque": "Limite aceito",
+  "frase": "Um limite preserva a forma do que você oferece",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "introvertidos",
+  "formato": "erro_do_pablo",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Em grupos, você aceita convites demais para não parecer distante? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quando eu era aprendiz de oleiro, aceitei moldar um copo enorme para uma feira, embora minhas mãos pedissem pausa.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Enchi-o de barro até a borda. No forno, abriu uma fenda; eu havia forçado o tamanho.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse copo nas suas mãos. Você cabe nessa imagem ou continua aumentando o que oferece para não decepcionar?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu digo sim antes de descobrir se realmente quero estar ali.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O copo não falhou por falta de cuidado; recebeu mais do que sua forma podia sustentar.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Que sim seu corpo já transformou em rachadura?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-04"
+}
