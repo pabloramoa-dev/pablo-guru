@@ -34,6 +34,7 @@ jobs:
           ffmpeg -v error -i output/Pablo_Guru_Mochila_V2.mp4 -f null -
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: pablo-guru-mochila-v2
           path: output/Pablo_Guru_Mochila_V2.mp4
           if-no-files-found: error

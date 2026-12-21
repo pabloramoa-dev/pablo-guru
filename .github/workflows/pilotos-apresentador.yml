@@ -57,4 +57,4 @@ jobs:
             output/presenter/**/*.mp4
             output/presenter/**/roteiro_convite.json
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 3

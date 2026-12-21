@@ -48,6 +48,7 @@ jobs:
           test -s output/pablo-guru-a-estacao-v2.mp4
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: pablo-guru-a-estacao-v2
           path: output/pablo-guru-a-estacao-v2.mp4
           if-no-files-found: error
