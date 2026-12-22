@@ -1,0 +1,49 @@
+{
+  "id": "o-espelho-do-obrigado",
+  "title": "O espelho do obrigado",
+  "capa": "O sorriso perfeito",
+  "prop": "mirror",
+  "destaque": "Carinho recebido",
+  "frase": "Gratidão não precisa ser perfeita para ser verdadeira",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "perfeccionistas",
+  "formato": "humor",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Se até agradecer precisa sair perfeito, você transforma carinho em prova? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa confeitaria de bairro, uma boleira guardava um espelho para conferir o sorriso ao receber elogios.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Um cliente disse “obrigado”. Ela ensaiou três sorrisos; o espelho caiu no bolo. Todos aplaudiram a sobremesa brilhante.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse espelho na sua mão. Você recebe carinho ou procura a expressão certa para merecê-lo?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava tentando agradecer tão direito que transformava carinho em mais uma tarefa perfeita.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "O espelho não mostrava gratidão; mostrava o esforço de parecer merecedora dela.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você poderia agradecer sem parecer impecável?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-05"
+}
