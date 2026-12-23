@@ -1,0 +1,49 @@
+{
+  "id": "o-mapa-que-mudou",
+  "title": "O mapa que mudou",
+  "capa": "O filho que mudou",
+  "prop": "map",
+  "destaque": "Território novo",
+  "frase": "Amar também é acompanhar territórios que nascem",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "pais_de_adolescentes",
+  "formato": "marina_discorda",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Seu filho muda diante dos seus olhos, e você tenta conversar com quem ele era? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa estação costeira, uma faroleira guardava um mapa desenhado pelo filho quando criança.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A cada mês, ele traçava outra rota. Ela apagava as novas linhas para conservar o primeiro desenho.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine esse mapa nas suas mãos. Você conhece seu filho ou tenta devolver-lhe a forma que já mudou?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Mas, Pablo Guru, se eu aceitar cada mudança, como continuo sendo mãe ou pai quando ele se afasta?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Entendo o medo: o mapa não perdia o caminho; mostrava que amar também é acompanhar territórios que nascem.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Você sente falta dele, ou da versão que sabia reconhecer?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-06"
+}
