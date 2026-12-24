@@ -1,0 +1,49 @@
+{
+  "id": "a-lupa-da-autocritica",
+  "title": "A lupa da autocrítica",
+  "capa": "O erro ampliado",
+  "prop": "magnifier",
+  "destaque": "Campo estreito",
+  "frase": "A autocrítica pode apagar o cuidado que permanece",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "quem_cuida_na_saude",
+  "formato": "caderno",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Depois de cuidar de todos, um erro pequeno faz você se tratar como inimigo? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa enfermaria, uma enfermeira guardava uma lupa no bolso do avental.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Após cada plantão, ampliava o menor tremor da própria mão e esquecia tudo que ela sustentara.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa lupa na sua mão. Você procura reparar o cuidado ou encontrar uma falha para se condenar?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, isso lembra o que anotei ontem: “Amar também é acompanhar territórios que nascem.” Eu também mudo quando erro.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A lupa não revelava uma profissional pior; revelava como a autocrítica estreita o campo até apagar tudo que permanece.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem você seria se seu erro não ocupasse você inteiro?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-07"
+}
