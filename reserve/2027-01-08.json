@@ -1,0 +1,49 @@
+{
+  "id": "a-estacao-da-presenca",
+  "title": "A estação da presença",
+  "capa": "A presença que ficou",
+  "prop": "station",
+  "destaque": "Presença adiada",
+  "frase": "Sua presença também precisa chegar em casa",
+  "emocao": "INQUIETAÇÃO",
+  "publico": "professores",
+  "formato": "parabola",
+  "segments": [
+    {
+      "speaker": "asker",
+      "text": "Depois da aula, sua presença fica na sala enquanto você chega vazio em casa? Escute isso.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Numa escola rural, uma professora guardava uma pequena estação de trem sobre a mesa.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Toda tarde, ela mudava a estação para acompanhar o movimento dos alunos. Em casa, a estação continuava, mas ela não lembrava de ter chegado.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Agora imagine essa estação na sua mesa: você está presente com os alunos ou apenas atravessa o dia esperando voltar a si?",
+      "pause": 0.35
+    },
+    {
+      "speaker": "asker",
+      "text": "Pablo Guru, eu estava oferecendo minha presença a todos e guardando meu próprio corpo para depois.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "A estação não marcava chegadas; mostrava que sua presença também podia ficar sempre adiada.",
+      "pause": 0.35
+    },
+    {
+      "speaker": "pablo",
+      "text": "Quem recebe você quando a aula termina?",
+      "pause": 0.35
+    }
+  ],
+  "date": "2027-01-08"
+}
